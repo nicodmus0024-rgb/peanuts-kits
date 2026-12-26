@@ -10,6 +10,7 @@ app_version = "0.2.3"
 status = "playable"
 minutes = 7
 tested_on = "2026-12-26"
+log = "https://github.com/user-attachments/files/36869822/01001BE01908C000-20261226-103301.log"
 by = "nicodmus0024-rgb"
 notes = "14.2 min logged (~7 min active racing) at 60 fps cap (59.4 fps median, 55.9 fps active racing median, 2,856 MiB footprint peak) plus 10.3 min (~8 min active racing) at 30 fps cap (locked 29.7 fps, 2,922 MiB peak). Clean graphics, no crash."
 
@@ -23,5 +24,6 @@ app_version = "0.2.3"
 status = "playable"
 minutes = 7
 tested_on = "2026-12-26"
+log = "https://github.com/user-attachments/files/36869847/01001BE01908C000-20261226-104758.log"
 by = "nicodmus0024-rgb"
 notes = "10.0 min logged (~7 min active racing) at 60 fps cap with push_desc_qcom_old off (51.2 fps median, 48.6 fps active racing median, 2,356 MiB footprint peak). No crash; lighting flickers during gameplay."
